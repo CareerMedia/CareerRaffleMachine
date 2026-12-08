@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 8,
-  "updatedAt": "2026-12-08T19:28:59.947Z",
+  "revision": 9,
+  "updatedAt": "2026-12-08T19:29:19.174Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -245,7 +245,7 @@
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
       "totalParticipants": 0,
-      "prizeCount": 1,
+      "prizeCount": 5,
       "currentDraw": 1,
       "status": "draft",
       "participants": [],
