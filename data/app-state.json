@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 7,
-  "updatedAt": "2026-05-06T07:29:16.769Z",
+  "revision": 8,
+  "updatedAt": "2026-12-08T19:28:59.947Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -240,9 +240,20 @@
           "wonAt": "2026-05-06T07:29:16.769Z"
         }
       ]
+    },
+    "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
+      "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
+      "title": "Career Fair Focus Group Raffle",
+      "totalParticipants": 0,
+      "prizeCount": 1,
+      "currentDraw": 1,
+      "status": "draft",
+      "participants": [],
+      "winners": []
     }
   },
   "order": [
+    "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
     "demo-career-fair-giveaway",
     "test-mtit9617-avkge"
   ],
