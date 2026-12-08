@@ -1,16 +1,102 @@
 {
   "version": 1,
-  "revision": 9,
-  "updatedAt": "2026-12-08T19:29:19.174Z",
+  "revision": 10,
+  "updatedAt": "2026-12-08T23:49:12.725Z",
   "raffles": {
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 0,
+      "totalParticipants": 17,
       "prizeCount": 5,
       "currentDraw": 1,
       "status": "draft",
-      "participants": [],
+      "participants": [
+        {
+          "id": "participant-1796773752725-0",
+          "name": "Elka Barragan",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-1",
+          "name": "FLOWER BAILON",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-2",
+          "name": "Audrey Linares",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-3",
+          "name": "Tracy Harvey",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-4",
+          "name": "Julia Mussey",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-5",
+          "name": "Erika Pariona",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-6",
+          "name": "April Renteria",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-7",
+          "name": "Andrea Duran",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-8",
+          "name": "Smruti Patel",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-9",
+          "name": "Raiden Hall",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-10",
+          "name": "Nonna Avanesyan",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-11",
+          "name": "Keila Martinez-Lopez",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-12",
+          "name": "Joana Mayorga",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-13",
+          "name": "Monica Bellamy",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-14",
+          "name": "Mathy Geminiano",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-15",
+          "name": "Gavin Dion",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-16",
+          "name": "Shelly Ulman",
+          "eligible": true
+        }
+      ],
       "winners": []
     },
     "demo-career-fair-giveaway": {
