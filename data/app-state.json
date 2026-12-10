@@ -3,340 +3,6 @@
   "revision": 12,
   "updatedAt": "2026-12-10T19:01:36.900Z",
   "raffles": {
-    "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
-      "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
-      "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 17,
-      "prizeCount": 5,
-      "currentDraw": 1,
-      "status": "draft",
-      "participants": [
-        {
-          "id": "participant-1796773752725-0",
-          "name": "Elka Barragan",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-1",
-          "name": "FLOWER BAILON",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-2",
-          "name": "Audrey Linares",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-3",
-          "name": "Tracy Harvey",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-4",
-          "name": "Julia Mussey",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-5",
-          "name": "Erika Pariona",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-6",
-          "name": "April Renteria",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-7",
-          "name": "Andrea Duran",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-8",
-          "name": "Smruti Patel",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-9",
-          "name": "Raiden Hall",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-10",
-          "name": "Nonna Avanesyan",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-11",
-          "name": "Keila Martinez-Lopez",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-12",
-          "name": "Joana Mayorga",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-13",
-          "name": "Monica Bellamy",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-14",
-          "name": "Mathy Geminiano",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-15",
-          "name": "Gavin Dion",
-          "eligible": true
-        },
-        {
-          "id": "participant-1796773752725-16",
-          "name": "Shelly Ulman",
-          "eligible": true
-        }
-      ],
-      "winners": []
-    },
-    "demo-career-fair-giveaway": {
-      "id": "demo-career-fair-giveaway",
-      "title": "Career Fair Giveaway",
-      "totalParticipants": 0,
-      "prizeCount": 10,
-      "currentDraw": 15,
-      "status": "active",
-      "participants": [
-        {
-          "id": "participant-8",
-          "name": "Casey Nguyen",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788215385488-52",
-          "name": "Luis Hernandez",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788215385488-244",
-          "name": "Luis Hernandez",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788215385488-256",
-          "name": "Luis Hernandez",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788215385488-374",
-          "name": "Chloe Anderson",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-0",
-          "name": "Yes",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-1",
-          "name": "No",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-2",
-          "name": "Yes",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-3",
-          "name": "No",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-4",
-          "name": "Hell Yeah",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788216200583-5",
-          "name": "Hell No",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788323007122-0",
-          "name": "Bryce",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788323007122-1",
-          "name": "Kate",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788323007122-2",
-          "name": "Bri",
-          "eligible": false
-        }
-      ],
-      "winners": [
-        {
-          "id": "winner-2-1788215330246",
-          "participantId": "participant-8",
-          "participantName": "Casey Nguyen",
-          "drawNumber": 2,
-          "wonAt": "2026-08-31T22:28:50.246Z"
-        },
-        {
-          "id": "winner-3-1788215569866",
-          "participantId": "participant-1788215385488-374",
-          "participantName": "Chloe Anderson",
-          "drawNumber": 3,
-          "wonAt": "2026-08-31T22:32:49.866Z"
-        },
-        {
-          "id": "winner-4-1788216429114",
-          "participantId": "participant-1788215385488-256",
-          "participantName": "Luis Hernandez",
-          "drawNumber": 4,
-          "wonAt": "2026-08-31T22:47:09.114Z"
-        },
-        {
-          "id": "winner-5-1788216064320",
-          "participantId": "participant-1788215385488-244",
-          "participantName": "Luis Hernandez",
-          "drawNumber": 5,
-          "wonAt": "2026-08-31T22:41:04.320Z"
-        },
-        {
-          "id": "winner-6-1788216093518",
-          "participantId": "participant-1788215385488-52",
-          "participantName": "Luis Hernandez",
-          "drawNumber": 6,
-          "wonAt": "2026-08-31T22:41:33.518Z"
-        },
-        {
-          "id": "winner-7-1788216323905",
-          "participantId": "participant-1788216200583-4",
-          "participantName": "Hell Yeah",
-          "drawNumber": 7,
-          "wonAt": "2026-08-31T22:45:23.905Z"
-        },
-        {
-          "id": "winner-8-1788216342286",
-          "participantId": "participant-1788216200583-3",
-          "participantName": "No",
-          "drawNumber": 8,
-          "wonAt": "2026-08-31T22:45:42.286Z"
-        },
-        {
-          "id": "winner-9-1788216401296",
-          "participantId": "participant-1788216200583-0",
-          "participantName": "Yes",
-          "drawNumber": 9,
-          "wonAt": "2026-08-31T22:46:41.296Z"
-        },
-        {
-          "id": "winner-10-1788216532665",
-          "participantId": "participant-1788216200583-2",
-          "participantName": "Yes",
-          "drawNumber": 10,
-          "wonAt": "2026-08-31T22:48:52.665Z"
-        },
-        {
-          "id": "winner-11-1788217747373",
-          "participantId": "participant-1788216200583-1",
-          "participantName": "No",
-          "drawNumber": 11,
-          "wonAt": "2026-08-31T23:09:07.373Z"
-        },
-        {
-          "id": "winner-12-1788217904597",
-          "participantId": "participant-1788216200583-5",
-          "participantName": "Hell No",
-          "drawNumber": 12,
-          "wonAt": "2026-08-31T23:11:44.597Z"
-        },
-        {
-          "id": "winner-12-1788323035441",
-          "participantId": "participant-1788323007122-0",
-          "participantName": "Bryce",
-          "drawNumber": 12,
-          "wonAt": "2026-09-02T04:23:55.441Z"
-        },
-        {
-          "id": "winner-13-1788323059982",
-          "participantId": "participant-1788323007122-1",
-          "participantName": "Kate",
-          "drawNumber": 13,
-          "wonAt": "2026-09-02T04:24:19.982Z"
-        },
-        {
-          "id": "winner-14-1788331081621",
-          "participantId": "participant-1788323007122-2",
-          "participantName": "Bri",
-          "drawNumber": 14,
-          "wonAt": "2026-09-02T06:38:01.621Z"
-        }
-      ]
-    },
-    "test-mtit9617-avkge": {
-      "id": "test-mtit9617-avkge",
-      "title": "Test",
-      "totalParticipants": 2,
-      "prizeCount": 1,
-      "currentDraw": 4,
-      "status": "draft",
-      "participants": [
-        {
-          "id": "participant-1788275982108-0",
-          "name": "Bryce Simon",
-          "eligible": false
-        },
-        {
-          "id": "participant-1788275982108-1",
-          "name": "Bryce Simon",
-          "eligible": false
-        },
-        {
-          "id": "participant-1778037666087-0",
-          "name": "Aidyn Kinchen",
-          "eligible": false
-        },
-        {
-          "id": "participant-1778037666087-1",
-          "name": "Kate Peterson",
-          "eligible": true
-        },
-        {
-          "id": "participant-1778037666087-2",
-          "name": "Lauren Kosich",
-          "eligible": true
-        }
-      ],
-      "winners": [
-        {
-          "id": "winner-1-1788276076606",
-          "participantId": "participant-1788275982108-1",
-          "participantName": "Bryce Simon",
-          "drawNumber": 1,
-          "wonAt": "2026-09-01T15:21:16.606Z"
-        },
-        {
-          "id": "winner-2-1788276788189",
-          "participantId": "participant-1788275982108-0",
-          "participantName": "Bryce Simon",
-          "drawNumber": 2,
-          "wonAt": "2026-09-01T15:33:08.189Z"
-        },
-        {
-          "id": "winner-3-1778052556769",
-          "participantId": "participant-1778037666087-0",
-          "participantName": "Aidyn Kinchen",
-          "drawNumber": 3,
-          "wonAt": "2026-05-06T07:29:16.769Z"
-        }
-      ]
-    },
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
       "title": "Freshman Raffle",
@@ -952,6 +618,340 @@
         }
       ],
       "winners": []
+    },
+    "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
+      "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
+      "title": "Career Fair Focus Group Raffle",
+      "totalParticipants": 17,
+      "prizeCount": 5,
+      "currentDraw": 1,
+      "status": "draft",
+      "participants": [
+        {
+          "id": "participant-1796773752725-0",
+          "name": "Elka Barragan",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-1",
+          "name": "FLOWER BAILON",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-2",
+          "name": "Audrey Linares",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-3",
+          "name": "Tracy Harvey",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-4",
+          "name": "Julia Mussey",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-5",
+          "name": "Erika Pariona",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-6",
+          "name": "April Renteria",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-7",
+          "name": "Andrea Duran",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-8",
+          "name": "Smruti Patel",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-9",
+          "name": "Raiden Hall",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-10",
+          "name": "Nonna Avanesyan",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-11",
+          "name": "Keila Martinez-Lopez",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-12",
+          "name": "Joana Mayorga",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-13",
+          "name": "Monica Bellamy",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-14",
+          "name": "Mathy Geminiano",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-15",
+          "name": "Gavin Dion",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796773752725-16",
+          "name": "Shelly Ulman",
+          "eligible": true
+        }
+      ],
+      "winners": []
+    },
+    "demo-career-fair-giveaway": {
+      "id": "demo-career-fair-giveaway",
+      "title": "Career Fair Giveaway",
+      "totalParticipants": 0,
+      "prizeCount": 10,
+      "currentDraw": 15,
+      "status": "active",
+      "participants": [
+        {
+          "id": "participant-8",
+          "name": "Casey Nguyen",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788215385488-52",
+          "name": "Luis Hernandez",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788215385488-244",
+          "name": "Luis Hernandez",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788215385488-256",
+          "name": "Luis Hernandez",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788215385488-374",
+          "name": "Chloe Anderson",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-0",
+          "name": "Yes",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-1",
+          "name": "No",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-2",
+          "name": "Yes",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-3",
+          "name": "No",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-4",
+          "name": "Hell Yeah",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788216200583-5",
+          "name": "Hell No",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788323007122-0",
+          "name": "Bryce",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788323007122-1",
+          "name": "Kate",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788323007122-2",
+          "name": "Bri",
+          "eligible": false
+        }
+      ],
+      "winners": [
+        {
+          "id": "winner-2-1788215330246",
+          "participantId": "participant-8",
+          "participantName": "Casey Nguyen",
+          "drawNumber": 2,
+          "wonAt": "2026-08-31T22:28:50.246Z"
+        },
+        {
+          "id": "winner-3-1788215569866",
+          "participantId": "participant-1788215385488-374",
+          "participantName": "Chloe Anderson",
+          "drawNumber": 3,
+          "wonAt": "2026-08-31T22:32:49.866Z"
+        },
+        {
+          "id": "winner-4-1788216429114",
+          "participantId": "participant-1788215385488-256",
+          "participantName": "Luis Hernandez",
+          "drawNumber": 4,
+          "wonAt": "2026-08-31T22:47:09.114Z"
+        },
+        {
+          "id": "winner-5-1788216064320",
+          "participantId": "participant-1788215385488-244",
+          "participantName": "Luis Hernandez",
+          "drawNumber": 5,
+          "wonAt": "2026-08-31T22:41:04.320Z"
+        },
+        {
+          "id": "winner-6-1788216093518",
+          "participantId": "participant-1788215385488-52",
+          "participantName": "Luis Hernandez",
+          "drawNumber": 6,
+          "wonAt": "2026-08-31T22:41:33.518Z"
+        },
+        {
+          "id": "winner-7-1788216323905",
+          "participantId": "participant-1788216200583-4",
+          "participantName": "Hell Yeah",
+          "drawNumber": 7,
+          "wonAt": "2026-08-31T22:45:23.905Z"
+        },
+        {
+          "id": "winner-8-1788216342286",
+          "participantId": "participant-1788216200583-3",
+          "participantName": "No",
+          "drawNumber": 8,
+          "wonAt": "2026-08-31T22:45:42.286Z"
+        },
+        {
+          "id": "winner-9-1788216401296",
+          "participantId": "participant-1788216200583-0",
+          "participantName": "Yes",
+          "drawNumber": 9,
+          "wonAt": "2026-08-31T22:46:41.296Z"
+        },
+        {
+          "id": "winner-10-1788216532665",
+          "participantId": "participant-1788216200583-2",
+          "participantName": "Yes",
+          "drawNumber": 10,
+          "wonAt": "2026-08-31T22:48:52.665Z"
+        },
+        {
+          "id": "winner-11-1788217747373",
+          "participantId": "participant-1788216200583-1",
+          "participantName": "No",
+          "drawNumber": 11,
+          "wonAt": "2026-08-31T23:09:07.373Z"
+        },
+        {
+          "id": "winner-12-1788217904597",
+          "participantId": "participant-1788216200583-5",
+          "participantName": "Hell No",
+          "drawNumber": 12,
+          "wonAt": "2026-08-31T23:11:44.597Z"
+        },
+        {
+          "id": "winner-12-1788323035441",
+          "participantId": "participant-1788323007122-0",
+          "participantName": "Bryce",
+          "drawNumber": 12,
+          "wonAt": "2026-09-02T04:23:55.441Z"
+        },
+        {
+          "id": "winner-13-1788323059982",
+          "participantId": "participant-1788323007122-1",
+          "participantName": "Kate",
+          "drawNumber": 13,
+          "wonAt": "2026-09-02T04:24:19.982Z"
+        },
+        {
+          "id": "winner-14-1788331081621",
+          "participantId": "participant-1788323007122-2",
+          "participantName": "Bri",
+          "drawNumber": 14,
+          "wonAt": "2026-09-02T06:38:01.621Z"
+        }
+      ]
+    },
+    "test-mtit9617-avkge": {
+      "id": "test-mtit9617-avkge",
+      "title": "Test",
+      "totalParticipants": 2,
+      "prizeCount": 1,
+      "currentDraw": 4,
+      "status": "draft",
+      "participants": [
+        {
+          "id": "participant-1788275982108-0",
+          "name": "Bryce Simon",
+          "eligible": false
+        },
+        {
+          "id": "participant-1788275982108-1",
+          "name": "Bryce Simon",
+          "eligible": false
+        },
+        {
+          "id": "participant-1778037666087-0",
+          "name": "Aidyn Kinchen",
+          "eligible": false
+        },
+        {
+          "id": "participant-1778037666087-1",
+          "name": "Kate Peterson",
+          "eligible": true
+        },
+        {
+          "id": "participant-1778037666087-2",
+          "name": "Lauren Kosich",
+          "eligible": true
+        }
+      ],
+      "winners": [
+        {
+          "id": "winner-1-1788276076606",
+          "participantId": "participant-1788275982108-1",
+          "participantName": "Bryce Simon",
+          "drawNumber": 1,
+          "wonAt": "2026-09-01T15:21:16.606Z"
+        },
+        {
+          "id": "winner-2-1788276788189",
+          "participantId": "participant-1788275982108-0",
+          "participantName": "Bryce Simon",
+          "drawNumber": 2,
+          "wonAt": "2026-09-01T15:33:08.189Z"
+        },
+        {
+          "id": "winner-3-1778052556769",
+          "participantId": "participant-1778037666087-0",
+          "participantName": "Aidyn Kinchen",
+          "drawNumber": 3,
+          "wonAt": "2026-05-06T07:29:16.769Z"
+        }
+      ]
     }
   },
   "order": [
