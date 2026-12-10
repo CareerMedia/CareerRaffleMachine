@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 11,
-  "updatedAt": "2026-12-10T19:01:06.009Z",
+  "revision": 12,
+  "updatedAt": "2026-12-10T19:01:36.900Z",
   "raffles": {
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
@@ -340,11 +340,617 @@
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
       "title": "Freshman Raffle",
-      "totalParticipants": 0,
-      "prizeCount": 1,
+      "totalParticipants": 121,
+      "prizeCount": 5,
       "currentDraw": 1,
-      "status": "draft",
-      "participants": [],
+      "status": "active",
+      "participants": [
+        {
+          "id": "participant-1796929296900-0",
+          "name": "meredithbeanss",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-1",
+          "name": "inferno37_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-2",
+          "name": "maiquel61767",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-3",
+          "name": "st3phhk",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-4",
+          "name": "emma_covarrubias1527",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-5",
+          "name": "nyg_279",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-6",
+          "name": "f3r4l_fr0g",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-7",
+          "name": "_jv20.rw_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-8",
+          "name": "del.aila.4",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-9",
+          "name": "rubydoobiedooba",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-10",
+          "name": "asiamoore_love",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-11",
+          "name": "arirod319",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-12",
+          "name": "mmmichiii._",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-13",
+          "name": "joyoffline.mp3",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-14",
+          "name": "jx.mzs",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-15",
+          "name": "z10naka",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-16",
+          "name": "julianaa_real",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-17",
+          "name": "brunette.boots",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-18",
+          "name": "galleryofchlooo_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-19",
+          "name": "crispyribonick",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-20",
+          "name": "mia_.segura",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-21",
+          "name": "idkdude_805",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-22",
+          "name": "lizz_8449",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-23",
+          "name": "blu_ejay08",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-24",
+          "name": "juice.818",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-25",
+          "name": "dozious",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-26",
+          "name": "angel_to_kewl",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-27",
+          "name": "ssebtann",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-28",
+          "name": "ddiego.88_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-29",
+          "name": "nene6string77",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-30",
+          "name": "ham3zz310",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-31",
+          "name": "smileingreek",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-32",
+          "name": "magaly_salto",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-33",
+          "name": "erikvoilit",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-34",
+          "name": "olivesia_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-35",
+          "name": "annievessie",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-36",
+          "name": "creamermcdreamer",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-37",
+          "name": "bluejay142099",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-38",
+          "name": "smudge1932",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-39",
+          "name": "tiffanylanaee",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-40",
+          "name": "keiwi02",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-41",
+          "name": "ordin_aryuuu",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-42",
+          "name": "jennnyyyyh",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-43",
+          "name": "ihavebeefwithsatan",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-44",
+          "name": "0mar_1511",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-45",
+          "name": "g_gg810",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-46",
+          "name": "doonday",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-47",
+          "name": "caden.oso",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-48",
+          "name": "dany_loves_cats_08",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-49",
+          "name": "basementfox16",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-50",
+          "name": "cinnamonblvss",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-51",
+          "name": "jona.than_1g",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-52",
+          "name": "3stefani.24",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-53",
+          "name": "silly_kitty2131",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-54",
+          "name": "444_.guerita",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-55",
+          "name": "j3nnyylol",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-56",
+          "name": "mellyy38",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-57",
+          "name": "jad3y.__",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-58",
+          "name": "1rvz.james",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-59",
+          "name": "ssshaggy444",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-60",
+          "name": "brisglorizeth",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-61",
+          "name": "jayden.pham3",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-62",
+          "name": "fofo_bruinsaba",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-63",
+          "name": "jackii.real",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-64",
+          "name": "alexis_22204",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-65",
+          "name": "jeneferjaramillo",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-66",
+          "name": "yuhjonas",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-67",
+          "name": "z0mbieunicxrnrot",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-68",
+          "name": "hannav.25",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-69",
+          "name": "xkisssxx",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-70",
+          "name": "evelync._.o8",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-71",
+          "name": "validdsss",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-72",
+          "name": "kimssdiarry",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-73",
+          "name": "andreaaraylenee",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-74",
+          "name": "puddle_cookie",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-75",
+          "name": "dannygarduno_4",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-76",
+          "name": "jazlynn_guevara",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-77",
+          "name": "mariana.itzel31",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-78",
+          "name": "yaichi__kun",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-79",
+          "name": "bigvale1713",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-80",
+          "name": "adam_sant32",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-81",
+          "name": "s3ean1",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-82",
+          "name": "ander214781",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-83",
+          "name": "lil.riottt",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-84",
+          "name": "alkiana22",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-85",
+          "name": "lilkeyri.503",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-86",
+          "name": "velasquezh_16",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-87",
+          "name": "ytineresevol",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-88",
+          "name": "soop53d",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-89",
+          "name": "7xabiii.r",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-90",
+          "name": "cmilagalvis",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-91",
+          "name": "phil_8o5",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-92",
+          "name": "zoeamore1",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-93",
+          "name": "julianamvp24",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-94",
+          "name": "calebmonke_14",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-95",
+          "name": "stardust.eatr",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-96",
+          "name": "taraneh0827",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-97",
+          "name": "kam_jam31",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-98",
+          "name": "eddiepenguin2024",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-99",
+          "name": "arshii.kkaur",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-100",
+          "name": "saminapeya",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-101",
+          "name": "themanzpanz",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-102",
+          "name": "red.loca_19",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-103",
+          "name": "eli_zeppeli",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-104",
+          "name": "_deszeree_",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-105",
+          "name": "johnsxrld",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-106",
+          "name": "mc08z",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-107",
+          "name": "sugarbonsaii",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-108",
+          "name": "mil0._.wtf",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-109",
+          "name": "phil_up07",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-110",
+          "name": "nowat.8",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-111",
+          "name": "mehrzaker8397",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-112",
+          "name": "mayaastreet",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-113",
+          "name": "qmandaaa___",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-114",
+          "name": "gellimelloow",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-115",
+          "name": "fionasarkissian",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-116",
+          "name": "iluvktho",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-117",
+          "name": "jonathanpaloma._.2134",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-118",
+          "name": "chrissy_wakeup_now",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-119",
+          "name": "kent05710",
+          "eligible": true
+        },
+        {
+          "id": "participant-1796929296900-120",
+          "name": "rubystarzz",
+          "eligible": true
+        }
+      ],
       "winners": []
     }
   },
