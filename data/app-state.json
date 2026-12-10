@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "revision": 12,
-  "updatedAt": "2026-12-10T19:01:36.900Z",
+  "revision": 14,
+  "updatedAt": "2026-12-10T19:05:14.933Z",
   "raffles": {
+    "sophomores-raffle-mxhxfrg5-6ujsp": {
+      "id": "sophomores-raffle-mxhxfrg5-6ujsp",
+      "title": "Sophomores Raffle",
+      "totalParticipants": 0,
+      "prizeCount": 1,
+      "currentDraw": 1,
+      "status": "draft",
+      "participants": [],
+      "winners": []
+    },
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
       "title": "Freshman Raffle",
@@ -622,9 +632,9 @@
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 17,
+      "totalParticipants": 16,
       "prizeCount": 5,
-      "currentDraw": 1,
+      "currentDraw": 2,
       "status": "draft",
       "participants": [
         {
@@ -710,10 +720,18 @@
         {
           "id": "participant-1796773752725-16",
           "name": "Shelly Ulman",
-          "eligible": true
+          "eligible": false
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "id": "winner-1-1796929353174",
+          "participantId": "participant-1796773752725-16",
+          "participantName": "Shelly Ulman",
+          "drawNumber": 1,
+          "wonAt": "2026-12-10T19:02:33.174Z"
+        }
+      ]
     },
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -955,6 +973,7 @@
     }
   },
   "order": [
+    "sophomores-raffle-mxhxfrg5-6ujsp",
     "freshman-raffle-mxhxafdl-1q1j3",
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
     "demo-career-fair-giveaway",
