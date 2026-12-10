@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 17,
-  "updatedAt": "2026-12-10T19:06:43.551Z",
+  "revision": 18,
+  "updatedAt": "2026-12-10T19:44:16.380Z",
   "raffles": {
     "sophomores-raffle-mxhxfrg5-6ujsp": {
       "id": "sophomores-raffle-mxhxfrg5-6ujsp",
@@ -1401,9 +1401,20 @@
           "wonAt": "2026-05-06T07:29:16.769Z"
         }
       ]
+    },
+    "junior-raffle-mxhyty4c-3rpg6": {
+      "id": "junior-raffle-mxhyty4c-3rpg6",
+      "title": "Junior Raffle",
+      "totalParticipants": 0,
+      "prizeCount": 1,
+      "currentDraw": 1,
+      "status": "draft",
+      "participants": [],
+      "winners": []
     }
   },
   "order": [
+    "junior-raffle-mxhyty4c-3rpg6",
     "sophomores-raffle-mxhxfrg5-6ujsp",
     "freshman-raffle-mxhxafdl-1q1j3",
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
