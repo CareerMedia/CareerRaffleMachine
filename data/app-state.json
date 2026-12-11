@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 53,
-  "updatedAt": "2026-12-11T22:32:33.525Z",
+  "revision": 54,
+  "updatedAt": "2026-12-11T22:33:09.073Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -249,9 +249,9 @@
     "senior-raffle-mxhywdxa-u3kp0": {
       "id": "senior-raffle-mxhywdxa-u3kp0",
       "title": "Senior Raffle",
-      "totalParticipants": 363,
+      "totalParticipants": 362,
       "prizeCount": 6,
-      "currentDraw": 6,
+      "currentDraw": 7,
       "status": "active",
       "participants": [
         {
@@ -802,7 +802,7 @@
         {
           "id": "participant-1797024014930-108",
           "name": "beverlybrunes",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1797024014930-109",
@@ -2130,6 +2130,13 @@
           "participantName": "thescribevirginialee",
           "drawNumber": 5,
           "wonAt": "2026-12-11T22:32:33.524Z"
+        },
+        {
+          "id": "winner-6-1797028389072",
+          "participantId": "participant-1797024014930-108",
+          "participantName": "beverlybrunes",
+          "drawNumber": 6,
+          "wonAt": "2026-12-11T22:33:09.072Z"
         }
       ]
     },
