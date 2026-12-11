@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 23,
-  "updatedAt": "2026-12-11T21:10:12.381Z",
+  "revision": 24,
+  "updatedAt": "2026-12-11T21:10:36.491Z",
   "raffles": {
     "test-mtit9617-avkge": {
       "id": "test-mtit9617-avkge",
@@ -4961,15 +4961,15 @@
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 15,
+      "totalParticipants": 14,
       "prizeCount": 5,
-      "currentDraw": 3,
+      "currentDraw": 4,
       "status": "draft",
       "participants": [
         {
           "id": "participant-1796773752725-0",
           "name": "Elka Barragan",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796773752725-1",
@@ -5066,6 +5066,13 @@
           "participantName": "Gavin Dion",
           "drawNumber": 2,
           "wonAt": "2026-12-11T16:54:31.267Z"
+        },
+        {
+          "id": "winner-3-1797023436491",
+          "participantId": "participant-1796773752725-0",
+          "participantName": "Elka Barragan",
+          "drawNumber": 3,
+          "wonAt": "2026-12-11T21:10:36.491Z"
         }
       ]
     }
