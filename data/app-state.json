@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 47,
-  "updatedAt": "2026-12-11T22:27:42.192Z",
+  "revision": 48,
+  "updatedAt": "2026-12-11T22:28:00.522Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -2108,9 +2108,9 @@
     "junior-raffle-mxhyty4c-3rpg6": {
       "id": "junior-raffle-mxhyty4c-3rpg6",
       "title": "Junior Raffle",
-      "totalParticipants": 355,
+      "totalParticipants": 354,
       "prizeCount": 5,
-      "currentDraw": 4,
+      "currentDraw": 5,
       "status": "active",
       "participants": [
         {
@@ -3206,7 +3206,7 @@
         {
           "id": "participant-1796931876404-218",
           "name": "bobabella13",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796931876404-219",
@@ -3925,6 +3925,13 @@
           "participantName": "flygod_jrr",
           "drawNumber": 3,
           "wonAt": "2026-12-11T22:27:42.191Z"
+        },
+        {
+          "id": "winner-4-1797028080521",
+          "participantId": "participant-1796931876404-218",
+          "participantName": "bobabella13",
+          "drawNumber": 4,
+          "wonAt": "2026-12-11T22:28:00.521Z"
         }
       ]
     },
