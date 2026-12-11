@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 35,
-  "updatedAt": "2026-12-11T22:20:04.372Z",
+  "revision": 36,
+  "updatedAt": "2026-12-11T22:20:29.340Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -4350,9 +4350,9 @@
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
       "title": "Freshman Raffle",
-      "totalParticipants": 120,
+      "totalParticipants": 119,
       "prizeCount": 5,
-      "currentDraw": 2,
+      "currentDraw": 3,
       "status": "active",
       "participants": [
         {
@@ -4858,7 +4858,7 @@
         {
           "id": "participant-1796929296900-100",
           "name": "saminapeya",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796929296900-101",
@@ -4968,6 +4968,13 @@
           "participantName": "mehrzaker8397",
           "drawNumber": 1,
           "wonAt": "2026-12-11T22:20:04.372Z"
+        },
+        {
+          "id": "winner-2-1797027629339",
+          "participantId": "participant-1796929296900-100",
+          "participantName": "saminapeya",
+          "drawNumber": 2,
+          "wonAt": "2026-12-11T22:20:29.339Z"
         }
       ]
     },
