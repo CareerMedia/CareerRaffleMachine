@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 39,
-  "updatedAt": "2026-12-11T22:21:30.170Z",
+  "revision": 40,
+  "updatedAt": "2026-12-11T22:23:52.223Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -3909,9 +3909,9 @@
     "sophomores-raffle-mxhxfrg5-6ujsp": {
       "id": "sophomores-raffle-mxhxfrg5-6ujsp",
       "title": "Sophomores Raffle",
-      "totalParticipants": 86,
+      "totalParticipants": 85,
       "prizeCount": 5,
-      "currentDraw": 1,
+      "currentDraw": 2,
       "status": "active",
       "participants": [
         {
@@ -4157,7 +4157,7 @@
         {
           "id": "participant-1796929603551-48",
           "name": "juansfilmreel",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796929603551-49",
@@ -4345,7 +4345,15 @@
           "eligible": true
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "id": "winner-1-1797027832223",
+          "participantId": "participant-1796929603551-48",
+          "participantName": "juansfilmreel",
+          "drawNumber": 1,
+          "wonAt": "2026-12-11T22:23:52.223Z"
+        }
+      ]
     },
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
