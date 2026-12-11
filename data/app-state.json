@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 34,
-  "updatedAt": "2026-12-11T21:48:04.860Z",
+  "revision": 35,
+  "updatedAt": "2026-12-11T22:20:04.372Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -4350,9 +4350,9 @@
     "freshman-raffle-mxhxafdl-1q1j3": {
       "id": "freshman-raffle-mxhxafdl-1q1j3",
       "title": "Freshman Raffle",
-      "totalParticipants": 121,
+      "totalParticipants": 120,
       "prizeCount": 5,
-      "currentDraw": 1,
+      "currentDraw": 2,
       "status": "active",
       "participants": [
         {
@@ -4913,7 +4913,7 @@
         {
           "id": "participant-1796929296900-111",
           "name": "mehrzaker8397",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796929296900-112",
@@ -4961,7 +4961,15 @@
           "eligible": true
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "id": "winner-1-1797027604372",
+          "participantId": "participant-1796929296900-111",
+          "participantName": "mehrzaker8397",
+          "drawNumber": 1,
+          "wonAt": "2026-12-11T22:20:04.372Z"
+        }
+      ]
     },
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
