@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 49,
-  "updatedAt": "2026-12-11T22:28:16.442Z",
+  "revision": 50,
+  "updatedAt": "2026-12-11T22:31:23.186Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -249,9 +249,9 @@
     "senior-raffle-mxhywdxa-u3kp0": {
       "id": "senior-raffle-mxhywdxa-u3kp0",
       "title": "Senior Raffle",
-      "totalParticipants": 367,
+      "totalParticipants": 366,
       "prizeCount": 6,
-      "currentDraw": 2,
+      "currentDraw": 3,
       "status": "active",
       "participants": [
         {
@@ -762,7 +762,7 @@
         {
           "id": "participant-1797024014930-100",
           "name": "jed4zo",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1797024014930-101",
@@ -2102,6 +2102,13 @@
           "participantName": "thisisherexodus",
           "drawNumber": 1,
           "wonAt": "2026-12-11T21:10:12.376Z"
+        },
+        {
+          "id": "winner-2-1797028283186",
+          "participantId": "participant-1797024014930-100",
+          "participantName": "jed4zo",
+          "drawNumber": 2,
+          "wonAt": "2026-12-11T22:31:23.186Z"
         }
       ]
     },
