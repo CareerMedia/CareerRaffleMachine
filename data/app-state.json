@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 21,
-  "updatedAt": "2026-12-10T19:46:52.037Z",
+  "revision": 22,
+  "updatedAt": "2026-12-11T16:54:31.267Z",
   "raffles": {
     "test-mtit9617-avkge": {
       "id": "test-mtit9617-avkge",
@@ -4953,9 +4953,9 @@
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 16,
+      "totalParticipants": 15,
       "prizeCount": 5,
-      "currentDraw": 2,
+      "currentDraw": 3,
       "status": "draft",
       "participants": [
         {
@@ -5036,7 +5036,7 @@
         {
           "id": "participant-1796773752725-15",
           "name": "Gavin Dion",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796773752725-16",
@@ -5051,6 +5051,13 @@
           "participantName": "Shelly Ulman",
           "drawNumber": 1,
           "wonAt": "2026-12-10T19:02:33.174Z"
+        },
+        {
+          "id": "winner-2-1797008071267",
+          "participantId": "participant-1796773752725-15",
+          "participantName": "Gavin Dion",
+          "drawNumber": 2,
+          "wonAt": "2026-12-11T16:54:31.267Z"
         }
       ]
     }
