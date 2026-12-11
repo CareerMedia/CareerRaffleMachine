@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 33,
-  "updatedAt": "2026-12-11T21:43:14.503Z",
+  "revision": 34,
+  "updatedAt": "2026-12-11T21:48:04.860Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -4966,9 +4966,9 @@
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 9,
+      "totalParticipants": 8,
       "prizeCount": 5,
-      "currentDraw": 11,
+      "currentDraw": 12,
       "status": "draft",
       "participants": [
         {
@@ -5004,7 +5004,7 @@
         {
           "id": "participant-1796773752725-6",
           "name": "April Renteria",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796773752725-7",
@@ -5127,6 +5127,13 @@
           "participantName": "Tracy Harvey",
           "drawNumber": 10,
           "wonAt": "2026-12-11T21:43:14.503Z"
+        },
+        {
+          "id": "winner-11-1797025684860",
+          "participantId": "participant-1796773752725-6",
+          "participantName": "April Renteria",
+          "drawNumber": 11,
+          "wonAt": "2026-12-11T21:48:04.860Z"
         }
       ]
     }
