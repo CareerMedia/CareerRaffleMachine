@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 43,
-  "updatedAt": "2026-12-11T22:24:41.864Z",
+  "revision": 44,
+  "updatedAt": "2026-12-11T22:25:02.545Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -3909,15 +3909,15 @@
     "sophomores-raffle-mxhxfrg5-6ujsp": {
       "id": "sophomores-raffle-mxhxfrg5-6ujsp",
       "title": "Sophomores Raffle",
-      "totalParticipants": 82,
+      "totalParticipants": 81,
       "prizeCount": 5,
-      "currentDraw": 5,
+      "currentDraw": 6,
       "status": "active",
       "participants": [
         {
           "id": "participant-1796929603551-0",
           "name": "mickeymou.belle",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796929603551-1",
@@ -4373,6 +4373,13 @@
           "participantName": "lynn.luvs.u.lots",
           "drawNumber": 4,
           "wonAt": "2026-12-11T22:24:41.864Z"
+        },
+        {
+          "id": "winner-5-1797027902545",
+          "participantId": "participant-1796929603551-0",
+          "participantName": "mickeymou.belle",
+          "drawNumber": 5,
+          "wonAt": "2026-12-11T22:25:02.545Z"
         }
       ]
     },
