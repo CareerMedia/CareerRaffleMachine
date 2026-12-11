@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 31,
-  "updatedAt": "2026-12-11T21:32:57.432Z",
+  "revision": 32,
+  "updatedAt": "2026-12-11T21:39:31.808Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -4966,9 +4966,9 @@
     "career-fair-focus-group-raffle-mxf3elnv-0z9ri": {
       "id": "career-fair-focus-group-raffle-mxf3elnv-0z9ri",
       "title": "Career Fair Focus Group Raffle",
-      "totalParticipants": 11,
+      "totalParticipants": 10,
       "prizeCount": 5,
-      "currentDraw": 9,
+      "currentDraw": 10,
       "status": "draft",
       "participants": [
         {
@@ -4999,7 +4999,7 @@
         {
           "id": "participant-1796773752725-5",
           "name": "Erika Pariona",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796773752725-6",
@@ -5113,6 +5113,13 @@
           "participantName": "Julia Mussey",
           "drawNumber": 8,
           "wonAt": "2026-12-11T21:32:57.431Z"
+        },
+        {
+          "id": "winner-9-1797025171808",
+          "participantId": "participant-1796773752725-5",
+          "participantName": "Erika Pariona",
+          "drawNumber": 9,
+          "wonAt": "2026-12-11T21:39:31.808Z"
         }
       ]
     }
