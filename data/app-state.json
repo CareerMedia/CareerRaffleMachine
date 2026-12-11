@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 46,
-  "updatedAt": "2026-12-11T22:27:25.286Z",
+  "revision": 47,
+  "updatedAt": "2026-12-11T22:27:42.192Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -2108,9 +2108,9 @@
     "junior-raffle-mxhyty4c-3rpg6": {
       "id": "junior-raffle-mxhyty4c-3rpg6",
       "title": "Junior Raffle",
-      "totalParticipants": 356,
+      "totalParticipants": 355,
       "prizeCount": 5,
-      "currentDraw": 3,
+      "currentDraw": 4,
       "status": "active",
       "participants": [
         {
@@ -3456,7 +3456,7 @@
         {
           "id": "participant-1796931876404-268",
           "name": "flygod_jrr",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796931876404-269",
@@ -3918,6 +3918,13 @@
           "participantName": "baby_shopao",
           "drawNumber": 2,
           "wonAt": "2026-12-11T22:27:25.285Z"
+        },
+        {
+          "id": "winner-3-1797028062191",
+          "participantId": "participant-1796931876404-268",
+          "participantName": "flygod_jrr",
+          "drawNumber": 3,
+          "wonAt": "2026-12-11T22:27:42.191Z"
         }
       ]
     },
