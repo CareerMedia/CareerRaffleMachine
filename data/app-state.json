@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 22,
-  "updatedAt": "2026-12-11T16:54:31.267Z",
+  "revision": 23,
+  "updatedAt": "2026-12-11T21:10:12.381Z",
   "raffles": {
     "test-mtit9617-avkge": {
       "id": "test-mtit9617-avkge",
@@ -249,9 +249,9 @@
     "senior-raffle-mxhywdxa-u3kp0": {
       "id": "senior-raffle-mxhywdxa-u3kp0",
       "title": "Senior Raffle",
-      "totalParticipants": 367,
+      "totalParticipants": 366,
       "prizeCount": 5,
-      "currentDraw": 1,
+      "currentDraw": 2,
       "status": "active",
       "participants": [
         {
@@ -352,7 +352,7 @@
         {
           "id": "participant-1796932012037-19",
           "name": "thisisherexodus",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796932012037-20",
@@ -2090,7 +2090,15 @@
           "eligible": true
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "id": "winner-1-1797023412375",
+          "participantId": "participant-1796932012037-19",
+          "participantName": "thisisherexodus",
+          "drawNumber": 1,
+          "wonAt": "2026-12-11T21:10:12.376Z"
+        }
+      ]
     },
     "junior-raffle-mxhyty4c-3rpg6": {
       "id": "junior-raffle-mxhyty4c-3rpg6",
