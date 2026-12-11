@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 44,
-  "updatedAt": "2026-12-11T22:25:02.545Z",
+  "revision": 45,
+  "updatedAt": "2026-12-11T22:27:07.904Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -2108,9 +2108,9 @@
     "junior-raffle-mxhyty4c-3rpg6": {
       "id": "junior-raffle-mxhyty4c-3rpg6",
       "title": "Junior Raffle",
-      "totalParticipants": 358,
+      "totalParticipants": 357,
       "prizeCount": 5,
-      "currentDraw": 1,
+      "currentDraw": 2,
       "status": "active",
       "participants": [
         {
@@ -2726,7 +2726,7 @@
         {
           "id": "participant-1796931876404-122",
           "name": "davidzonum",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1796931876404-123",
@@ -3904,7 +3904,15 @@
           "eligible": true
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "id": "winner-1-1797028027903",
+          "participantId": "participant-1796931876404-122",
+          "participantName": "davidzonum",
+          "drawNumber": 1,
+          "wonAt": "2026-12-11T22:27:07.903Z"
+        }
+      ]
     },
     "sophomores-raffle-mxhxfrg5-6ujsp": {
       "id": "sophomores-raffle-mxhxfrg5-6ujsp",
