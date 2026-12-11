@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 41,
-  "updatedAt": "2026-12-11T22:24:08.276Z",
+  "revision": 42,
+  "updatedAt": "2026-12-11T22:24:25.882Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -3909,9 +3909,9 @@
     "sophomores-raffle-mxhxfrg5-6ujsp": {
       "id": "sophomores-raffle-mxhxfrg5-6ujsp",
       "title": "Sophomores Raffle",
-      "totalParticipants": 84,
+      "totalParticipants": 83,
       "prizeCount": 5,
-      "currentDraw": 3,
+      "currentDraw": 4,
       "status": "active",
       "participants": [
         {
@@ -4342,7 +4342,7 @@
         {
           "id": "participant-1796929603551-85",
           "name": "someone_named_cris",
-          "eligible": true
+          "eligible": false
         }
       ],
       "winners": [
@@ -4359,6 +4359,13 @@
           "participantName": "sadafmorpv",
           "drawNumber": 2,
           "wonAt": "2026-12-11T22:24:08.276Z"
+        },
+        {
+          "id": "winner-3-1797027865882",
+          "participantId": "participant-1796929603551-85",
+          "participantName": "someone_named_cris",
+          "drawNumber": 3,
+          "wonAt": "2026-12-11T22:24:25.882Z"
         }
       ]
     },
