@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 51,
-  "updatedAt": "2026-12-11T22:31:45.638Z",
+  "revision": 52,
+  "updatedAt": "2026-12-11T22:32:08.159Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -249,9 +249,9 @@
     "senior-raffle-mxhywdxa-u3kp0": {
       "id": "senior-raffle-mxhywdxa-u3kp0",
       "title": "Senior Raffle",
-      "totalParticipants": 365,
+      "totalParticipants": 364,
       "prizeCount": 6,
-      "currentDraw": 4,
+      "currentDraw": 5,
       "status": "active",
       "participants": [
         {
@@ -1787,7 +1787,7 @@
         {
           "id": "participant-1797024014930-305",
           "name": "christalw78",
-          "eligible": true
+          "eligible": false
         },
         {
           "id": "participant-1797024014930-306",
@@ -2116,6 +2116,13 @@
           "participantName": "okousa48",
           "drawNumber": 3,
           "wonAt": "2026-12-11T22:31:45.638Z"
+        },
+        {
+          "id": "winner-4-1797028328157",
+          "participantId": "participant-1797024014930-305",
+          "participantName": "christalw78",
+          "drawNumber": 4,
+          "wonAt": "2026-12-11T22:32:08.157Z"
         }
       ]
     },
