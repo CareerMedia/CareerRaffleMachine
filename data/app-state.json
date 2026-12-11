@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 30,
-  "updatedAt": "2026-12-11T21:32:57.163Z",
+  "revision": 31,
+  "updatedAt": "2026-12-11T21:32:57.432Z",
   "raffles": {
     "demo-career-fair-giveaway": {
       "id": "demo-career-fair-giveaway",
@@ -4968,7 +4968,7 @@
       "title": "Career Fair Focus Group Raffle",
       "totalParticipants": 11,
       "prizeCount": 5,
-      "currentDraw": 8,
+      "currentDraw": 9,
       "status": "draft",
       "participants": [
         {
@@ -5106,6 +5106,13 @@
           "participantName": "Julia Mussey",
           "drawNumber": 7,
           "wonAt": "2026-12-11T21:32:57.163Z"
+        },
+        {
+          "id": "winner-8-1797024777431",
+          "participantId": "participant-1796773752725-4",
+          "participantName": "Julia Mussey",
+          "drawNumber": 8,
+          "wonAt": "2026-12-11T21:32:57.431Z"
         }
       ]
     }
